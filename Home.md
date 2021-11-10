@@ -130,7 +130,7 @@ stateForm.getValues();
 // };
 ```
 
-### Example with onclick listener
+### Example with onchange listener
 
 ```js
 var root = W.getElementById('root');
