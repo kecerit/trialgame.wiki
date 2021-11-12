@@ -1,5 +1,5 @@
 - status : incomplete
-- version : 7.x
+- version : 7.x DEV
 
 ## Illustration
 
@@ -83,6 +83,9 @@ Default: "datalist".
 
     - highlight: If TRUE, if current value is not the correct
           value, widget will be highlighted. Default: FALSE.
+
+- **setChoices(choices, append)**: creates the choice menu and enables `listener`.
+    Notice: it updates the display.
 
 ## Return Value
 
